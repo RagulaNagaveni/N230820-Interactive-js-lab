@@ -1,145 +1,319 @@
-/* General reset */
+/* 1. Basic Reset & Page Font */
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
-/* Page styling */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f8f9fa;
+  background-color: #f4f4f9;
   color: #333;
   line-height: 1.6;
 }
 
-/* Header */
+/* 2. Header & Navigation */
 .site-header {
-  background-color: #222;
-  color: white;
-  padding: 20px;
-  text-align: center;
+  background-color: #ffffff;
+  padding: 15px 30px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
 }
 
-.site-header nav {
-  margin-top: 15px;
-}
-
-.site-header nav a {
-  color: white;
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #e65100;
   text-decoration: none;
-  margin: 0 12px;
 }
 
-/* Main sections */
-section {
-  padding: 40px 8%;
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
 }
 
-h1, h2, h3 {
-  margin-bottom: 15px;
+nav a:hover {
+  color: #e65100;
 }
 
-/* Hero section */
+/* 3. Hero Banner */
 .hero {
-  background-color: #fff0dc;
-  text-align: center;
-  padding: 60px 20px;
+  background-color: #fff3e0;
+  padding: 50px 30px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #ffe0b2;
 }
 
 .hero h1 {
   font-size: 36px;
-  color: #d35400;
+  margin: 10px 0;
 }
 
-/* Content cards */
-.card,
-.food-card {
-  background-color: white;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+.hero h1 span {
+  color: #e65100;
 }
 
-/* Food menu */
-.menu-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 20px;
+.hero p {
+  margin-bottom: 20px;
+  color: #555;
 }
 
-.food-card {
+.hero-art {
   text-align: center;
 }
 
-.food-card button,
-button {
-  background-color: #e67e22;
-  color: white;
-  border: none;
-  padding: 10px 18px;
-  border-radius: 6px;
-  cursor: pointer;
+.plate {
+  font-size: 70px;
 }
 
-button:hover {
-  background-color: #ca6f1e;
+.float {
+  display: inline-block;
+  background-color: #ffffff;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #e65100;
+  border: 1px solid #ffcc80;
 }
 
-/* Shopping cart */
-.cart {
-  background-color: white;
-  padding: 25px;
-  border-radius: 10px;
-  margin-top: 20px;
+/* 4. Sections & Headings */
+.section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
 }
 
-.cart-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 0;
-  border-bottom: 1px solid #ddd;
+.eyebrow {
+  font-size: 12px;
+  font-weight: bold;
+  color: #e65100;
+  letter-spacing: 1px;
 }
 
-/* Inputs */
-input,
-select {
-  padding: 10px;
-  margin: 8px 0;
+.section h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* 5. Cards & Grids (Modules 01 - 05) */
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.concept-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.concept-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.concept-card p {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Inputs & Output Boxes */
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
   border: 1px solid #ccc;
   border-radius: 5px;
 }
 
-/* Output messages */
-.output {
-  background-color: #eee;
-  padding: 15px;
-  margin-top: 15px;
+pre {
+  background-color: #222;
+  color: #00e676;
+  padding: 12px;
   border-radius: 6px;
+  margin-top: 15px;
+  font-size: 14px;
+  overflow-x: auto;
 }
 
-/* Footer */
-footer {
-  background-color: #222;
-  color: white;
+.event-demo {
+  background-color: #eee;
+  padding: 15px;
+  border-radius: 5px;
   text-align: center;
+  cursor: pointer;
+}
+
+/* 6. Buttons */
+.btn {
+  display: inline-block;
+  background-color: #e65100;
+  color: #ffffff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  margin: 4px 2px;
+}
+
+.btn:hover {
+  background-color: #bf360c;
+}
+
+.btn-primary {
+  padding: 12px 20px;
+  font-size: 16px;
+}
+
+/* 7. Food Menu & Shopping Cart */
+.menu-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.food-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+.food-emoji {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.food-card h3 {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.food-card p {
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.add-btn {
+  width: 100%;
+}
+
+/* Cart Box */
+.cart-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
   padding: 20px;
 }
 
-/* Mobile responsive design */
-@media (max-width: 600px) {
-  section {
-    padding: 25px 5%;
+.cart-card h3 {
+  margin-bottom: 10px;
+}
+
+#cartItems {
+  margin: 12px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.cart-card hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 12px 0;
+}
+
+.cart-card p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.cart-card h3:last-of-type {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.checkout-btn {
+  background-color: #2e7d32;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.checkout-btn:hover {
+  background-color: #1b5e20;
+}
+
+.clear-btn {
+  background-color: #757575;
+  width: 100%;
+  margin-top: 6px;
+}
+
+.clear-btn:hover {
+  background-color: #424242;
+}
+
+.small {
+  font-size: 12px;
+  color: #666;
+  margin-top: 10px;
+  display: block;
+  text-align: center;
+}
+
+/* 8. Footer */
+footer {
+  background-color: #222;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
+
+footer p {
+  font-size: 14px;
+  color: #bbb;
+  margin-top: 5px;
+}
+
+/* 9. Simple Mobile Stacking */
+@media (max-width: 768px) {
+  .menu-layout {
+    grid-template-columns: 1fr;
   }
 
-  .hero h1 {
-    font-size: 26px;
-  }
-
-  .site-header nav a {
-    display: inline-block;
-    margin: 5px;
+  .site-header {
+    flex-direction: column;
+    gap: 10px;
   }
 }
