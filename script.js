@@ -468,3 +468,74 @@ window.addEventListener("resize", function() {
 
 // Initial display
 renderCart();
+
+// LAB 03 EXTENSION: Typed.js, particles.js and Vanilla Tilt
+function initializeLibraryEffects() {
+  if (window.Typed) {
+    new Typed("#typed-text", {
+      strings: [
+        "Smart ordering.",
+        "Fresh food, happy campus!",
+        "Order your favourite meal!"
+      ],
+      typeSpeed: 55,
+      backSpeed: 35,
+      backDelay: 1400,
+      startDelay: 300,
+      loop: true,
+      showCursor: true,
+      cursorChar: "|"
+    });
+  } else {
+    console.warn("Typed.js could not be loaded.");
+  }
+
+  if (window.particlesJS) {
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 55, density: { enable: true, value_area: 800 } },
+        color: { value: "#e65100" },
+        shape: { type: "circle" },
+        opacity: { value: 0.35, random: true },
+        size: { value: 3, random: true },
+        line_linked: {
+          enable: true,
+          distance: 140,
+          color: "#ffb74d",
+          opacity: 0.25,
+          width: 1
+        },
+        move: { enable: true, speed: 1.2, out_mode: "out" }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: "grab" },
+          onclick: { enable: true, mode: "push" },
+          resize: true
+        },
+        modes: {
+          grab: { distance: 160, line_linked: { opacity: 0.5 } },
+          push: { particles_nb: 3 }
+        }
+      },
+      retina_detect: true
+    });
+  } else {
+    console.warn("particles.js could not be loaded.");
+  }
+
+  if (window.VanillaTilt) {
+    VanillaTilt.init(document.querySelectorAll(".food-card"), {
+      max: 12,
+      speed: 450,
+      glare: true,
+      "max-glare": 0.25,
+      scale: 1.03
+    });
+  } else {
+    console.warn("Vanilla Tilt could not be loaded.");
+  }
+}
+
+initializeLibraryEffects();

@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Campus Canteen</title>
   <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
   <script src="script.js" defer></script>
 </head>
 <body>
-
   <header class="site-header" id="home">
     <a class="brand" href="#home">Campus Canteen</a>
     <nav>
@@ -24,13 +26,14 @@
 
   <main>
     <section class="hero">
-      <div>
+      <div id="particles-js" aria-hidden="true"></div>
+      <div class="hero-content">
         <p class="eyebrow">INTERACTIVE JAVASCRIPT LAB</p>
-        <h1>Good food.<br><span>Smart ordering.</span></h1>
+        <h1>Good food.<br><span id="typed-text">Smart ordering.</span></h1>
         <p>Explore JavaScript concepts through a campus canteen ordering application.</p>
         <a class="btn btn-primary" href="#menu">Explore Menu →</a>
       </div>
-      <div class="hero-art">
+      <div class="hero-art hero-content">
         <div class="plate">🍛🍨</div>
         <span class="float">✦ Fresh Food</span>
       </div>
